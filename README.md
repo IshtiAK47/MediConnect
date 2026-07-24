@@ -16,9 +16,21 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Demo Credentials
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+All demo accounts use the password: `Password123!`
+
+| Role | Email | Dashboard URL |
+| --- | --- | --- |
+| **System Administrator** | `admin@mediconnect.local` | `/admin/dashboard` |
+| **Doctor** | `arif.doctor@mediconnect.local` | `/doctor/dashboard` |
+| **Patient** | `rahat.patient@mediconnect.local` | `/patient/dashboard` |
+| **Receptionist** | `reception@mediconnect.local` | `/receptionist/dashboard` |
+| **Pharmacist** | `pharmacy@mediconnect.local` | `/pharmacist/dashboard` |
+| **Lab Technician** | `lab@mediconnect.local` | `/lab/dashboard` |
+
+You can also click the quick-fill role buttons at [http://localhost:3000/login](http://localhost:3000/login) to populate these credentials automatically.
+
 
 ## Learn More
 
