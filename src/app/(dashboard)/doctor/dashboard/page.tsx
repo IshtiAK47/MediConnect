@@ -169,7 +169,7 @@ export default async function DoctorDashboard() {
           </div>
           <div className="text-center">
             <p className="text-2xl font-bold">{doctor.consultationFee}</p>
-            <p className="text-blue-100 text-xs">Fee (GHS)</p>
+            <p className="text-blue-100 text-xs">Fee (BDT / ৳)</p>
           </div>
           <div className="text-center">
             <p className="text-2xl font-bold">{todayAppointments.length}</p>

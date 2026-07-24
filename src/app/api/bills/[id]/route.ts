@@ -60,7 +60,7 @@ export async function PATCH(
         recipientUserId: patient.userId,
         type: "bill_paid",
         title: "Payment Confirmed",
-        message: `Your payment of GHS ${bill.totalAmount.toFixed(2)} has been confirmed.`,
+        message: `Your payment of ৳${bill.totalAmount.toFixed(2)} has been confirmed.`,
         metadata: { billId: bill._id },
       });
     }

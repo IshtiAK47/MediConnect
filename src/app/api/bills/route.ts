@@ -102,7 +102,7 @@ export async function POST(req: NextRequest) {
       recipientUserId: patient.userId,
       type: "bill_generated",
       title: "Bill Generated",
-      message: `A bill of GHS ${totalAmount.toFixed(2)} has been generated for your appointment.`,
+      message: `A bill of ৳${totalAmount.toFixed(2)} has been generated for your appointment.`,
       metadata: { billId: bill._id },
     });
   }

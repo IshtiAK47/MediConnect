@@ -51,9 +51,9 @@ export default async function LandingPage() {
   ];
 
   const testimonials = [
-    { name: "Abena Owusu", role: "Patient", text: "MediConnect transformed my healthcare experience. Booking appointments online and getting prescription updates is so convenient!", rating: 5 },
-    { name: "Kofi Mensah", role: "Patient", text: "The AI assistant helped me understand my symptoms and guided me to the right specialist. Excellent service!", rating: 5 },
-    { name: "Akosua Adjei", role: "Patient", text: "The lab report system is fantastic. I got notified immediately when my results were ready. Highly recommended!", rating: 5 },
+    { name: "Rahat Ahmed", role: "Patient", text: "MediConnect transformed my healthcare experience. Booking appointments online and getting prescription updates is so convenient!", rating: 5 },
+    { name: "Sumaiya Kabir", role: "Patient", text: "The AI assistant helped me understand my symptoms and guided me to the right specialist. Excellent service!", rating: 5 },
+    { name: "Farhan Hasan", role: "Patient", text: "The lab report system is fantastic. I got notified immediately when my results were ready. Highly recommended!", rating: 5 },
   ];
 
   return (
@@ -265,7 +265,7 @@ export default async function LandingPage() {
                   </p>
                   <div className="mt-4 pt-4 border-t border-gray-100 dark:border-gray-700 flex items-center justify-between">
                     <span className="text-sm font-semibold text-gray-900 dark:text-white">
-                      GHS {doctor.profile?.consultationFee || 0} / visit
+                      ৳{doctor.profile?.consultationFee || 0} / visit
                     </span>
                     <Link
                       href="/register"
@@ -343,9 +343,9 @@ export default async function LandingPage() {
           </div>
           <div className="grid sm:grid-cols-3 gap-8 max-w-3xl mx-auto">
             {[
-              { icon: Phone, label: "Phone", value: "+233 55 000 0000" },
+              { icon: Phone, label: "Phone", value: "+880 1700 000000" },
               { icon: Mail, label: "Email", value: "info@mediconnect.hospital" },
-              { icon: MapPin, label: "Address", value: "Accra, Ghana" },
+              { icon: MapPin, label: "Address", value: "Dhaka, Bangladesh" },
             ].map(({ icon: Icon, label, value }) => (
               <div key={label} className="text-center">
                 <div className="w-12 h-12 mx-auto rounded-xl gradient-primary flex items-center justify-center mb-3">
